@@ -9,7 +9,7 @@ B = rng.normal(size=(300, 8))          # 300 points, 8 features
 def dist_loops(A: np.ndarray, B: np.ndarray) -> np.ndarray:
     """Pairwise Euclidean distances with explicit loops. Shape (n, m)."""
     nA, nB = A.shape[0], B.shape[0]
-    D = np.empty((nA, nB))
+    D = np.zeros((nA, nB), dtype=np.float64)
     for i in range(nA):
         for j in range(nB):
             for k in range(A.shape[1]):
