@@ -8,6 +8,6 @@ Run the benchmark with `python week01/day01_distances.py` and the test suite wit
 ## Timing Results
 | Method | Time | Speedup |
 | :--- | :--- | :--- |
-| `dist_loops` | `<your time> s` | `1x` |
-| `dist_broadcast` | `<your time> ms` | `<your speedup>x` |
-| `dist_vec` | `<your time> ms` | `<your speedup>x` |
+| `dist_loops` | `0.8547 s` | `1x` |
+| `dist_broadcast` | `12.39 ms` | `69x` |
+| `dist_vec` | `1.58 ms` | `542x` |

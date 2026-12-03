@@ -37,3 +37,14 @@ def test_hand_checkable_3_4_5() -> None:
         D = fn(A, B)
         assert D.shape == (1, 1)
         assert np.isclose(D[0, 0], 5.0)
+
+
+def test_dist_loops_no_uninitialized_memory() -> None:
+    # Dirty the heap with non-zero floats of the same shape, then free it
+    for _ in range(10):
+        dirty = np.full((4, 4), 999.0, dtype=np.float64)
+        del dirty
+        A = np.zeros((4, 2), dtype=np.float64)
+        B = np.zeros((4, 2), dtype=np.float64)
+        D = dist_loops(A, B)
+        assert np.allclose(D, 0.0)
