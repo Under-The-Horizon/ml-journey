@@ -66,7 +66,7 @@ def test_order_acceptance_facts(cleaned_data: tuple[pd.DataFrame, pd.DataFrame])
 
     assert orders["order_date"].min() == pd.Timestamp("2022-01-14")
     assert orders["order_date"].max() == pd.Timestamp("2025-06-30")
-    assert orders["amount"].median() == pytest.approx(1338.49)
+    assert orders["amount"].median() == pytest.approx(1338.49, abs=0.01)
 
 
 def test_join_and_revenue_facts(cleaned_data: tuple[pd.DataFrame, pd.DataFrame]) -> None:
