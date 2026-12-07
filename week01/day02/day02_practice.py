@@ -1,7 +1,7 @@
 from __future__ import annotations
 import numpy as np
 
-def exercise_easy(M: np.ndarray) -> np.ndarray:
+def exercise_easy(M: np.ndarray) -> tuple[np.ndarray, int, np.ndarray]:
     """Replace negative with 0 on copy, count replacement and get row argmax."""
     M_clipped = np.where( M < 0, 0, M)
     count_replaced = np.sum(M < 0)

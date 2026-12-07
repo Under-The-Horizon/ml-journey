@@ -16,7 +16,7 @@ def main() -> None:
 
     # 2. Seeded 60/20/20 split
     X_tr, y_tr, X_val, y_val, X_te, y_te = train_val_test_split(
-        X, y, fraction_train=(0.6, 0.2), seed=0
+        X, y, fractions=(0.6, 0.2), seed=0
     )
 
     # 3. Leakage-free standardization (fit on train only)

@@ -1,0 +1,551 @@
+customer_id,name,email,city,signup_date,age,segment
+1135,Rahul Reddy,rahul.reddy35@example.com,chennai,09/06/2023,58.0,Consumer
+1059,Kavya Das,kavya.das59@example.com,Pune,2024-09-14,45.0,
+1131,Ananya Sharma,ananya.sharma31@example.com,Pune,"Jun 29, 2022",51.0,home office
+1390,Aditya Singh,ADITYA.SINGH90@EXAMPLE.COM,Mumbai,2022-09-08,30.0,Consumer
+1193,Aarav Patel,AARAV.PATEL93@EXAMPLE.COM,Bangalore,2024-07-08,21.0,home office
+1015,Kavya Reddy,kavya.reddy15@example.com,HYDERABAD ,2023-03-06,67.0,Consumer
+1181,Priya Verma,PRIYA.VERMA81@EXAMPLE.COM, PUNE,2022-12-29,41.0,consumer
+1337,Saanvi Nair,,Kolkata,03/07/2024,69.0,Consumer
+1402,  Neha Nair ,NEHA.NAIR2@EXAMPLE.COM,kolkata,14/04/2023,28.0, CONSUMER
+1162,  Ishaan Chopra ,ishaan.chopra62@example.com,Jaipur,2024-02-03,69.0,corporate
+1387,DIYA PATEL,diya.patel87@example.com,Mumbai,"Mar 01, 2023",62.0,consumer
+1219,Sneha Gupta,sneha.gupta19@example.com,Mumbai,2022-04-27,24.0,consumer
+1117,Arjun Nair,arjun.nair17@example.com,Mumbai,2022-04-10,52.0,Consumer
+1062,  Kavya Mehta ,KAVYA.MEHTA62@EXAMPLE.COM,bengaluru,2022-09-23,39.0,Consumer
+1431,Diya Kulkarni,,chennai,2024-08-25,37.0,consumer
+1204,  Meera Verma ,meera.verma4@example.com,pune,2023-01-24,45.0,
+1125,Rohan Yadav,rohan.yadav25@example.com,DELHI ,2023-10-08,999.0,consumer
+1377,Diya Verma,diya.verma77@example.com,jaipur,2023-03-20,54.0,HOME OFFICE
+1449,DIYA NAIR,diya.nair49@example.com,Madras,2024-01-14,46.0,consumer
+1046,Arjun Iyer,ARJUN.IYER46@EXAMPLE.COM,Bengaluru,23/01/2024,63.0, CONSUMER
+1180,  Ishaan Sharma ,ishaan.sharma80@example.com,HYDERABAD ,2024-01-12,34.0,Home Office
+1175,aarav gupta,AARAV.GUPTA75@EXAMPLE.COM,Jaipur,2022-12-14,39.0, CONSUMER
+1493,Rahul Singh,RAHUL.SINGH93@EXAMPLE.COM,Jaipur,2023-08-10,34.0,Consumer
+1245,kavya das,kavya.das45@example.com, PUNE,"Dec 10, 2024",62.0,Home Office
+1271,Ishaan Khan,ishaan.khan71@example.com,pune,01/12/2024,35.0,corporate
+1127,Karan Sharma,karan.sharma27@example.com,delhi,"Oct 30, 2022",30.0,Corporate
+1303,Neha Bose,john.doe.example.com,Delhi,unknown,38.0,
+1044,aditya gupta,aditya.gupta44@example.com,hyderabad,2024-12-19,25.0,Corporate
+1228,Sneha Das,sneha.das28@example.com,Madras,0000-00-00,50.0,CORPORATE 
+1011,diya bose,diya.bose11@example.com,hyderabad,2024-04-20,59.0,
+1162,  ISHAAN CHOPRA ,ishaan.chopra62@example.com,jaipur,2024-02-03,69.0,  corporate 
+1028,kavya gupta,kavya.gupta28@example.com,Hyderabad,14/02/2024,49.0,CORPORATE 
+1103,Meera Singh,meera.singh3@example.com,delhi,15/05/2024,29.0,Consumer
+1267,Aditya Yadav,aditya.yadav67@example.com,Delhi,"Apr 10, 2024",44.0, CONSUMER
+1113,Saanvi Gupta,saanvi.gupta13@example.com, PUNE,N/A,67.0,corporate
+1363,Priya Yadav,PRIYA.YADAV63@EXAMPLE.COM,Madras,"May 15, 2024",39.0,Consumer
+1038,Arjun Patel,ARJUN.PATEL38@EXAMPLE.COM,delhi,2023-05-19,36.0, CONSUMER
+1297,Aditya Iyer,aditya.iyer97@example.com, MUMBAI,27/04/2024,60.0,Consumer
+1280,Sneha Kulkarni,sneha.kulkarni80@example.com,pune,"May 01, 2023",28.0,consumer
+1195,Priya Patel,priya.patel95@example.com,chennai,2022-05-08,38.0, CONSUMER
+1102,Ananya Mehta,ananya.mehta2@example.com,Chennai,24/12/2022,60.0,Consumer
+1261,Diya Kulkarni,diya.kulkarni61@example.com,Kolkata,2024-10-30,150.0,Home Office
+1128,Aditya Joshi,aditya.joshi28@example.com,Delhi,"Dec 27, 2023",63.0, CONSUMER
+1112,Aditya Nair,aditya.nair12@example.com,bengaluru,09/08/2022,29.0,Corporate
+1029,Kavya Bose,kavya.bose29@example.com,Calcutta,06/04/2024,39.0,Home Office
+1236,  Aditya Kulkarni ,aditya.kulkarni36@example.com,New Delhi,2023-09-28,45.0,Consumer
+1068,Ishaan Das,ishaan.das68@example.com, PUNE,2022-11-18,41.0,consumer
+1154,Karan Verma,KARAN.VERMA54@EXAMPLE.COM,hyderabad,2024-08-30,38.0,Corporate
+1133,Aarav Patel,aarav.patel33@example.com,kolkata,02/09/2022,60.0,consumer
+1122,arjun das,arjun.das22@example.com,Madras,18/12/2022,65.0, CONSUMER
+1169,Saanvi Nair,saanvi.nair69@example.com,bengaluru,2022-12-24,26.0,Consumer
+1289,Ananya Reddy,ananya.reddy89@example.com,DELHI ,04/09/2022,0.0,HOME OFFICE
+1281,neha bose,NEHA.BOSE81@EXAMPLE.COM,JAIPUR,2024-10-23,70.0,
+1397,Arjun Verma,arjun.verma97@example.com,kolkata,2024-06-29,28.0,Home Office
+1365,Priya Yadav,PRIYA.YADAV65@EXAMPLE.COM,DELHI ,2024-05-02,55.0,CORPORATE 
+1405,ishaan sharma,not_an_email,pune,03/05/2023,61.0, CONSUMER
+1198,Aarav Singh,AARAV.SINGH98@EXAMPLE.COM,Hyderabad,2022-03-22,29.0,Corporate
+1215,DIYA CHOPRA,diya.chopra15@example.com,Jaipur,26/09/2022,58.0, CONSUMER
+1017,Aditya Kulkarni,aditya.kulkarni17@example.com,bengaluru,22/02/2024,21.0,consumer
+1440,Neha Joshi,neha.joshi40@example.com,Calcutta,20/05/2023,33.0,home office
+1292,SNEHA GUPTA,sneha.gupta92@example.com,HYDERABAD ,2022-07-26,52.0,Consumer
+1066,Aarav Verma,aarav.verma66@example.com,Madras,2023-04-28,54.0,Corporate
+1210,Rahul Verma,rahul.verma10@example.com,New Delhi,2022-05-20,38.0,consumer
+1080,Aditya Khan,ADITYA.KHAN80@EXAMPLE.COM,Chennai,2023-01-29,22.0,consumer
+1202,Karan Singh,karan.singh2@example.com, PUNE,"Sep 05, 2024",58.0,consumer
+1307,Diya Patel,diya.patel7@example.com,chennai,2023-10-19,23.0,Consumer
+1327,Arjun Singh,,hyderabad,23/07/2023,54.0,consumer
+1468,  Sneha Yadav ,,mumbai,2022-04-23,40.0,Corporate
+1074,Ananya Patel,ANANYA.PATEL74@EXAMPLE.COM,DELHI ,2023-01-12,42.0,consumer
+1360,Vivaan Das,vivaan.das60@example.com, PUNE,07/03/2023,53.0,consumer
+1082,Diya Gupta,diya.gupta82@example.com,Jaipur,"Aug 31, 2023",30.0,consumer
+1356,Rahul Iyer,rahul.iyer56@example.com,Kolkata,2023-07-11,37.0,Home Office
+1464,PRIYA PATEL,not_an_email,Madras,2023-06-26,69.0,Home Office
+1487,Karan Patel,KARAN.PATEL87@EXAMPLE.COM,Pune,28/04/2022,,HOME OFFICE
+1321,Kavya Nair,kavya.nair21@example.com,pune,14/07/2022,, CONSUMER
+1081,Rohan Das,rohan.das81@example.com,Pune,2022-07-25,69.0,
+1170,Sneha Khan,SNEHA.KHAN70@EXAMPLE.COM, MUMBAI,"Aug 04, 2023",,HOME OFFICE
+1324,Sneha Mehta,,Bengaluru,"Feb 03, 2024",37.0,consumer
+1143,Aarav Gupta,AARAV.GUPTA43@EXAMPLE.COM,Hyderabad,26/02/2023,49.0,Consumer
+1230,Aarav Mehta,aarav.mehta30@example.com,Mumbai,2023-02-02,44.0,Corporate
+1332,  Kavya Joshi ,kavya.joshi32@example.com,New Delhi,"Jul 21, 2023",41.0, CONSUMER
+1156,Sneha Yadav,sneha.yadav56@example.com,kolkata,04/03/2022,42.0,consumer
+1058,Meera Kulkarni,meera.kulkarni58@example.com,Bangalore,25/06/2023,53.0, CONSUMER
+1288,sneha joshi,sneha.joshi88@example.com,hyderabad,08/01/2024,46.0, CONSUMER
+1315,Arjun Nair,arjun.nair15@example.com,Chennai,16/08/2023,52.0, CONSUMER
+1262,Karan Sharma,karan.sharma62@example.com,Kolkata,2023-12-07,39.0, CONSUMER
+1130,Kavya Iyer,kavya.iyer30@example.com,Bengaluru,"Sep 23, 2023",60.0,home office
+1426,VIVAAN DAS,vivaan.das26@example.com,Kolkata,2022-06-24,59.0,consumer
+1187,Neha Singh,neha.singh87@example.com,JAIPUR,2023-02-19,32.0,Home Office
+1383,Karan Reddy,KARAN.REDDY83@EXAMPLE.COM,chennai,0000-00-00,65.0, CONSUMER
+1158,  Arjun Verma ,arjun.verma58@example.com, PUNE,25/04/2024,68.0,HOME OFFICE
+1138,Karan Gupta,karan.gupta38@example.com,chennai,"Mar 05, 2024",42.0,consumer
+1359,Rahul Das,rahul.das59@example.com,JAIPUR,"Jan 13, 2022",67.0,corporate
+1108,Saanvi Kulkarni,saanvi.kulkarni8@example.com,Delhi,2023-07-11,32.0,Home Office
+1048,Aarav Khan,aarav.khan48@example.com,Chennai,0000-00-00,51.0,Consumer
+1186,Kavya Joshi,,Jaipur,"May 19, 2023",18.0,consumer
+1104,Arjun Gupta,ARJUN.GUPTA4@EXAMPLE.COM,HYDERABAD ,2024-02-15,46.0, CONSUMER
+1272,Kavya Nair,kavya.nair72@example.com,Kolkata,2022-11-27,150.0, CONSUMER
+1252,Ishaan Yadav,ishaan.yadav52@example.com,DELHI ,22/12/2024,26.0,HOME OFFICE
+1234,Neha Iyer,neha.iyer34@example.com,New Delhi,03/06/2022,60.0, CONSUMER
+1160,ADITYA GUPTA,ADITYA.GUPTA60@EXAMPLE.COM,Delhi,14/10/2022,67.0,Consumer
+1495,Ishaan Singh,ishaan.singh95@example.com,bengaluru,0000-00-00,66.0, CONSUMER
+1367,Sneha Iyer,SNEHA.IYER67@EXAMPLE.COM,kolkata,2024-03-05,24.0,Consumer
+1295,Ishaan Kulkarni,ISHAAN.KULKARNI95@EXAMPLE.COM,Delhi,"Jan 12, 2024",69.0,consumer
+1494,ADITYA BOSE,aditya.bose94@example.com, PUNE,"Mar 24, 2022",22.0,Consumer
+1500,  Saanvi Singh ,saanvi.singh0@example.com,New Delhi,2024-01-11,38.0, CONSUMER
+1346,Meera Verma,MEERA.VERMA46@EXAMPLE.COM, MUMBAI,2024-07-21,20.0,consumer
+1437,Diya Yadav,diya.yadav37@example.com,Chennai,2024-03-15,55.0, CONSUMER
+1331,  Sneha Sharma ,SNEHA.SHARMA31@EXAMPLE.COM,Madras,2022-11-15,39.0,Home Office
+1145,Kavya Reddy,kavya.reddy45@example.com,kolkata,27/09/2022,51.0,consumer
+1429,Aditya Gupta,ADITYA.GUPTA29@EXAMPLE.COM,BANGALORE,2024-12-14,27.0, CONSUMER
+1273,Ishaan Bose,ishaan.bose73@example.com,JAIPUR,07/11/2022,22.0,Consumer
+1400,Rohan Kulkarni,rohan.kulkarni0@example.com,bengaluru,10/12/2023,62.0,consumer
+1343,ISHAAN DAS,ishaan.das43@example.com,kolkata,"Dec 24, 2024",53.0,corporate
+1091,Aarav Iyer,aarav.iyer91@example.com,mumbai,"Jan 09, 2022",45.0,consumer
+1434,rahul bose,RAHUL.BOSE34@EXAMPLE.COM,Bengaluru,N/A,42.0,corporate
+1241,Karan Patel,KARAN.PATEL41@EXAMPLE.COM,pune,2023-06-13,38.0,Corporate
+1436,Neha Kulkarni,neha.kulkarni36@example.com,Calcutta,"Apr 22, 2022",39.0,Corporate
+1234,Neha Iyer,neha.iyer34@example.com,New Delhi,03/06/2022,60.0, CONSUMER
+1376,AARAV MEHTA,AARAV.MEHTA76@EXAMPLE.COM,  Chennai ,2023-01-22,38.0,CORPORATE
+1470,Aditya Reddy,aditya.reddy70@example.com,DELHI ,2022-08-02,41.0,consumer
+1171,Karan Kulkarni,karan.kulkarni71@example.com,Pune,10/12/2023,21.0,Consumer
+1389,Vivaan Das,vivaan.das89@example.com,delhi,09/03/2023,66.0,Corporate
+1212,ananya gupta,ananya.gupta12@example.com,New Delhi,03/09/2024,35.0,corporate
+1238,Saanvi Bose,saanvi.bose38@example.com,Pune,2023-04-19,42.0,consumer
+1041,  Kavya Nair ,KAVYA.NAIR41@EXAMPLE.COM,Madras,2023-11-03,64.0,home office
+1348,Aditya Joshi,aditya.joshi48@example.com,Jaipur,2024-01-17,65.0,consumer
+1444,Ishaan Iyer,ishaan.iyer44@example.com,Pune,23/02/2024,31.0, CONSUMER
+1132,  Ishaan Bose ,ishaan.bose32@example.com,pune,2023-11-07,63.0,corporate
+1281,Neha Bose,neha.bose81@example.com,jaipur,2024-10-23,70.0,
+1242,Aarav Gupta,aarav.gupta42@example.com,delhi,2024-06-18,57.0,consumer
+1416,Karan Iyer,KARAN.IYER16@EXAMPLE.COM,Madras,"Aug 11, 2023",31.0,Corporate
+1385,Ishaan Sharma,ISHAAN.SHARMA85@EXAMPLE.COM,HYDERABAD ,27/11/2022,61.0,Home Office
+1019,Vivaan Khan,vivaan.khan19@example.com,Kolkata,2022-09-22,63.0,CORPORATE 
+1472,Aarav Nair,aarav.nair72@example.com,chennai,2022-09-29,40.0, CONSUMER
+1190,  Ananya Sharma ,ananya.sharma90@example.com,BANGALORE,2022-01-20,65.0,Consumer
+1088,Rahul Mehta,rahul.mehta88@example.com, PUNE,"Nov 16, 2024",28.0,CORPORATE 
+1346,Meera Verma,MEERA.VERMA46@EXAMPLE.COM, MUMBAI,2024-07-21,20.0,consumer
+1452,Vivaan Mehta,vivaan.mehta52@example.com,DELHI ,2023-08-10,45.0,Corporate
+1211,MEERA GUPTA,john.doe.example.com,Calcutta,12/10/2022,40.0, CONSUMER
+1052,Rohan Joshi,rohan.joshi52@example.com,HYDERABAD ,2023-05-27,21.0,Consumer
+1438,Aditya Nair,ADITYA.NAIR38@EXAMPLE.COM,hyderabad,unknown,26.0, CONSUMER
+1225,Karan Kulkarni,KARAN.KULKARNI25@EXAMPLE.COM,chennai,"Jan 23, 2023",56.0,Consumer
+1456,Meera Chopra,meera.chopra56@example.com,jaipur,2024-01-11,30.0,HOME OFFICE
+1031,Arjun Mehta,arjun.mehta31@example.com,chennai,07/04/2023,63.0,CORPORATE 
+1067,Vivaan Singh,vivaan.singh67@example.com,Jaipur,"Sep 10, 2023",45.0, CONSUMER
+1248,ROHAN YADAV,ROHAN.YADAV48@EXAMPLE.COM,BANGALORE,2022-11-17,53.0,consumer
+1420,Aarav Iyer,aarav.iyer20@example.com,Calcutta,29/02/2024,49.0,consumer
+1351,Meera Mehta,meera.mehta51@example.com, PUNE,16/10/2023,62.0,home office
+1343,ISHAAN DAS,ishaan.das43@example.com,kolkata,"Dec 24, 2024",53.0,corporate
+1435,Saanvi Verma,SAANVI.VERMA35@EXAMPLE.COM,HYDERABAD ,2024-07-09,20.0,HOME OFFICE
+1016,Rahul Kulkarni,RAHUL.KULKARNI16@EXAMPLE.COM,kolkata,2023-08-22,70.0,
+1335,Kavya Joshi,KAVYA.JOSHI35@EXAMPLE.COM,Jaipur,2022-07-06,,Consumer
+1002,  Meera Reddy ,  MEERA.REDDY2@EXAMPLE.COM ,chennai,2024-09-09,52.0,  CORPORATE  
+1207,Vivaan Yadav,vivaan.yadav7@example.com,Kolkata,2022-12-11,50.0, CONSUMER
+1439,Rahul Kulkarni,RAHUL.KULKARNI39@EXAMPLE.COM,delhi,2022-11-19,24.0, CONSUMER
+1443,  Kavya Joshi ,kavya.joshi43@example.com,pune,2022-02-27,67.0,Home Office
+1451,neha bose,NEHA.BOSE51@EXAMPLE.COM,hyderabad,2024-08-04,50.0, CONSUMER
+1194,  Aarav Khan ,aarav.khan94@example.com,mumbai,"Aug 29, 2022",51.0,HOME OFFICE
+1433,Meera Iyer,meera.iyer33@example.com, PUNE,2024-02-03,24.0,consumer
+1413,Ishaan Verma,ishaan.verma13@example.com,Chennai,"Jun 04, 2022",21.0,Home Office
+1244,Meera Verma,meera.verma44@example.com,BANGALORE,2024-03-28,63.0,
+1290,Saanvi Patel,SAANVI.PATEL90@EXAMPLE.COM,chennai,24/05/2023,36.0,consumer
+1375,Saanvi Verma,saanvi.verma75@example.com,Chennai,2023-09-20,33.0,home office
+1497,Meera Das,meera.das97@example.com,chennai,2023-01-17,,CORPORATE 
+1408,ISHAAN MEHTA,ishaan.mehta8@example.com, PUNE,0000-00-00,64.0,Home Office
+1176,Saanvi Verma,saanvi.verma76@example.com,JAIPUR,13/01/2024,32.0,Consumer
+1026,  Diya Gupta ,diya.gupta26@example.com,Mumbai,"Mar 24, 2022",66.0,Consumer
+1137,Saanvi Kulkarni,saanvi.kulkarni37@example.com,DELHI ,0000-00-00,19.0,Consumer
+1461,Ananya Reddy,ananya.reddy61@example.com,hyderabad,2023-05-20,,corporate
+1391,Vivaan Joshi,vivaan.joshi91@example.com,Bombay,26/09/2024,45.0, CONSUMER
+1047,Vivaan Gupta,vivaan.gupta47@example.com,Bengaluru,2023-12-31,62.0, CONSUMER
+1483,aditya reddy,aditya.reddy83@example.com,Calcutta,"Sep 18, 2024",68.0,consumer
+1084,Sneha Gupta,SNEHA.GUPTA84@EXAMPLE.COM,HYDERABAD ,2023-05-01,21.0,Corporate
+1119,Saanvi Reddy,saanvi.reddy19@example.com,Madras,"Dec 31, 2022",63.0, CONSUMER
+1417,Sneha Gupta,SNEHA.GUPTA17@EXAMPLE.COM,Delhi,N/A,29.0,Consumer
+1455,Aarav Patel,aarav.patel55@example.com,delhi,2022-09-24,32.0,HOME OFFICE
+1167,  Aarav Bose ,aarav.bose67@example.com,Bangalore,20/02/2023,64.0,Home Office
+1205,Priya Iyer,,Mumbai,2022-01-01,63.0,Corporate
+1315,ARJUN NAIR,arjun.nair15@example.com,chennai,16/08/2023,52.0,   CONSUMER 
+1330,Arjun Iyer,arjun.iyer30@example.com,Chennai,2024-01-07,20.0,HOME OFFICE
+1255,  Sneha Joshi ,sneha.joshi55@example.com,Calcutta,01/10/2022,36.0, CONSUMER
+1060,Rohan Bose,rohan.bose60@example.com,bengaluru,2022-11-04,21.0,home office
+1269,  Vivaan Das ,VIVAAN.DAS69@EXAMPLE.COM,hyderabad,12/02/2022,64.0, CONSUMER
+1106,Aarav Kulkarni,AARAV.KULKARNI6@EXAMPLE.COM,DELHI ,2022-10-17,41.0,consumer
+1139,karan sharma,karan.sharma39@example.com, PUNE,2022-05-01,67.0,corporate
+1056,  Sneha Joshi ,SNEHA.JOSHI56@EXAMPLE.COM,JAIPUR,05/02/2023,60.0,Home Office
+1174,Arjun Kulkarni,arjun.kulkarni74@example.com,jaipur,2023-11-30,62.0,Consumer
+1282,Priya Joshi,priya.joshi82@example.com,Bengaluru,23/05/2024,32.0,home office
+1057,Rahul Verma,rahul.verma57@example.com,Bengaluru,14/04/2022,46.0,HOME OFFICE
+1250,Priya Singh,priya.singh50@example.com,hyderabad,16/06/2024,56.0,Consumer
+1240,Rahul Gupta,rahul.gupta40@example.com,HYDERABAD ,12/11/2022,55.0,consumer
+1347,vivaan joshi,,PUNE,"May 09, 2023",,CONSUMER
+1089,Priya Gupta,priya.gupta89@example.com,chennai,2024-04-04,44.0, CONSUMER
+1329,Priya Singh,priya.singh29@example.com, PUNE,"Dec 26, 2023",48.0, CONSUMER
+1025,Priya Khan,priya.khan25@example.com,kolkata,2024-07-28,25.0,Consumer
+1115,Saanvi Reddy,saanvi.reddy15@example.com,DELHI ,2024-10-14,41.0,consumer
+1140,Ishaan Kulkarni,ISHAAN.KULKARNI40@EXAMPLE.COM,chennai,24/05/2023,,Consumer
+1489,  Arjun Khan ,arjun.khan89@example.com,Madras,15/06/2022,63.0,CORPORATE 
+1032,Rohan Verma,@bar.com,chennai,2022-01-19,36.0,consumer
+1421,Arjun Iyer,arjun.iyer21@example.com,jaipur,"May 13, 2023",34.0,
+1477,ADITYA KULKARNI,ADITYA.KULKARNI77@EXAMPLE.COM,chennai,17/01/2024,36.0,Home Office
+1323,Diya Kulkarni,diya.kulkarni23@example.com,kolkata,2023-05-21,,consumer
+1378,  Diya Das ,diya.das78@example.com,Madras,2023-07-08,41.0,consumer
+1305,MEERA CHOPRA,meera.chopra5@example.com,JAIPUR,2022-07-06,42.0,home office
+1304,Neha Khan,@bar.com,delhi,14/09/2022,56.0, CONSUMER
+1024,Diya Kulkarni,diya.kulkarni24@example.com,Pune,2023-01-16,60.0,CORPORATE 
+1311,sneha gupta,SNEHA.GUPTA11@EXAMPLE.COM,Mumbai,03/06/2024,58.0,CORPORATE 
+1165,Ishaan Khan,ishaan.khan65@example.com,delhi,2023-03-01,20.0,Consumer
+1294,Vivaan Kulkarni,vivaan.kulkarni94@example.com,Hyderabad,2023-03-18,46.0,consumer
+1318,Ishaan Patel,ISHAAN.PATEL18@EXAMPLE.COM,BANGALORE,2024-06-20,,Consumer
+1055,Neha Mehta,, MUMBAI,2024-04-09,25.0,Corporate
+1341,Neha Sharma,neha.sharma41@example.com,kolkata,"May 20, 2024",33.0,consumer
+1129,ROHAN KULKARNI,ROHAN.KULKARNI29@EXAMPLE.COM,Bombay,"May 23, 2024",70.0, CONSUMER
+1098,Rohan Kulkarni,rohan.kulkarni98@example.com,Madras,2023-11-27,19.0,consumer
+1124,Meera Iyer,MEERA.IYER24@EXAMPLE.COM, MUMBAI,2023-12-22,33.0,home office
+1263,  Rahul Kulkarni ,rahul.kulkarni63@example.com,DELHI ,21/08/2022,,Consumer
+1412,Aarav Iyer,aarav.iyer12@example.com,delhi,2023-03-22,56.0, CONSUMER
+1425,Aditya Khan,ADITYA.KHAN25@EXAMPLE.COM,Pune,2024-09-27,31.0,home office
+1311,sneha gupta,SNEHA.GUPTA11@EXAMPLE.COM,Mumbai,03/06/2024,58.0,CORPORATE 
+1340,Karan Singh,KARAN.SINGH40@EXAMPLE.COM,Kolkata,2023-06-23,33.0, CONSUMER
+1099,  Arjun Chopra ,ARJUN.CHOPRA99@EXAMPLE.COM,Mumbai,2023-02-17,28.0,Corporate
+1374,Aarav Nair,aarav.nair74@example.com, PUNE,28/04/2023,55.0, CONSUMER
+1476,Ishaan Chopra,,Hyderabad,2024-03-26,68.0,Consumer
+1294,Vivaan Kulkarni,vivaan.kulkarni94@example.com,Hyderabad,2023-03-18,46.0,consumer
+1362,Sneha Joshi,sneha.joshi62@example.com,Bombay,2024-11-06,59.0,consumer
+1203,Vivaan Das,vivaan.das3@example.com,jaipur,"Nov 26, 2023",50.0,Corporate
+1392,Meera Nair,meera.nair92@example.com,Calcutta,2024-10-26,20.0,Corporate
+1270,Karan Singh,KARAN.SINGH70@EXAMPLE.COM,pune,N/A,59.0,consumer
+1285,  Rahul Joshi ,@bar.com,Jaipur,13/10/2022,, CONSUMER
+1178,Saanvi Nair,saanvi.nair78@example.com,Kolkata,2023-02-25,22.0,consumer
+1379,Priya Kulkarni,priya.kulkarni79@example.com,pune,"Mar 31, 2024",47.0,CORPORATE 
+1287,  Karan Yadav ,karan.yadav87@example.com,DELHI ,16/04/2023,,consumer
+1231,Arjun Nair,arjun.nair31@example.com,Mumbai,2024-04-24,56.0,consumer
+1147,Vivaan Khan,vivaan.khan47@example.com,delhi,28/05/2022,57.0,Corporate
+1496,Meera Reddy,meera.reddy96@example.com,Mumbai,30/10/2022,65.0,CORPORATE 
+1435,Saanvi Verma,SAANVI.VERMA35@EXAMPLE.COM,HYDERABAD ,2024-07-09,20.0,HOME OFFICE
+1366,  Sneha Chopra ,SNEHA.CHOPRA66@EXAMPLE.COM,BANGALORE,09/04/2024,53.0,HOME OFFICE
+1353,Aarav Kulkarni,aarav.kulkarni53@example.com,BANGALORE,13/03/2023,26.0,consumer
+1322,Ishaan Joshi,ishaan.joshi22@example.com,delhi,28/03/2024,,HOME OFFICE
+1189,Kavya Joshi,kavya.joshi89@example.com, PUNE,18/11/2023,22.0,consumer
+1299,Rohan Bose,ROHAN.BOSE99@EXAMPLE.COM,Bengaluru,N/A,47.0,corporate
+1050,AARAV IYER,aarav.iyer50@example.com,Kolkata,"Feb 22, 2024",70.0,CORPORATE 
+1109,Arjun Reddy,ARJUN.REDDY9@EXAMPLE.COM,bengaluru,"Oct 31, 2022",51.0,HOME OFFICE
+1334,Arjun Bose,arjun.bose34@example.com,hyderabad,2023-01-05,28.0,Corporate
+1191,Kavya Yadav,kavya.yadav91@example.com,Madras,"Mar 09, 2022",22.0,Consumer
+1004,Sneha Das,sneha.das4@example.com,Pune,2022-05-15,56.0,consumer
+1491,Arjun Gupta,arjun.gupta91@example.com,BANGALORE,2022-01-03,64.0,Consumer
+1197,Neha Mehta,neha.mehta97@example.com,Bangalore,2022-10-20,45.0,Consumer
+1141,Aarav Khan,aarav.khan41@example.com,chennai,"May 06, 2022",,Consumer
+1083,Karan Khan,karan.khan83@example.com,Bangalore,2023-10-04,52.0,consumer
+1480,Karan Khan,KARAN.KHAN80@EXAMPLE.COM,New Delhi,2024-02-05,28.0,home office
+1350,aarav sharma,AARAV.SHARMA50@EXAMPLE.COM,Chennai,15/01/2024,67.0, CONSUMER
+1054,Kavya Verma,KAVYA.VERMA54@EXAMPLE.COM,delhi,29/03/2023,0.0,Consumer
+1490,  Vivaan Mehta ,vivaan.mehta90@example.com,Pune,07/04/2023,39.0,corporate
+1085,Aditya Sharma,aditya.sharma85@example.com,Kolkata,"Feb 20, 2024",54.0,consumer
+1274,  Karan Khan ,karan.khan74@example.com,BANGALORE,2023-03-09,51.0,consumer
+1143,Aarav Gupta,AARAV.GUPTA43@EXAMPLE.COM,Hyderabad,26/02/2023,49.0,Consumer
+1180,  Ishaan Sharma ,ishaan.sharma80@example.com,HYDERABAD ,2024-01-12,34.0,Home Office
+1100,Rahul Iyer,rahul.iyer0@example.com,DELHI ,2024-08-10,23.0,consumer
+1075,KAVYA JOSHI,,Bombay,2024-08-27,27.0,Corporate
+1008,Ishaan Singh,ishaan.singh8@example.com,chennai,N/A,27.0,consumer
+1155,arjun mehta,arjun.mehta55@example.com,jaipur,2022-01-06,56.0,CORPORATE 
+1192,NEHA YADAV,neha.yadav92@example.com,Calcutta,"Jul 01, 2023",63.0,Consumer
+1361,Sneha Khan,SNEHA.KHAN61@EXAMPLE.COM,mumbai,2022-02-08,31.0, CONSUMER
+1051,Aditya Patel,aditya.patel51@example.com,JAIPUR,2023-06-12,68.0,Home Office
+1039,ananya kulkarni,ananya.kulkarni39@example.com,BANGALORE,"Apr 25, 2023",65.0,consumer
+1226,aditya patel,  ADITYA.PATEL26@EXAMPLE.COM ,PUNE,2024-02-21,37.0,HOME OFFICE
+1006,Neha Singh,neha.singh6@example.com,Pune,07/08/2023,23.0,Consumer
+1076,Aarav Das,aarav.das76@example.com,bengaluru,"Nov 09, 2023",56.0,CORPORATE 
+1249,VIVAAN SINGH,vivaan.singh49@example.com,Hyderabad,17/04/2022,57.0,home office
+1048,Aarav Khan,aarav.khan48@example.com,Chennai,0000-00-00,51.0,Consumer
+1071,SNEHA BOSE,sneha.bose71@example.com,Pune,23/04/2023,63.0,consumer
+1035,Neha Joshi,NEHA.JOSHI35@EXAMPLE.COM,New Delhi,2022-05-07,37.0,Corporate
+1226,Aditya Patel,ADITYA.PATEL26@EXAMPLE.COM,pune,2024-02-21,37.0,HOME OFFICE
+1012,RAHUL NAIR,rahul.nair12@example.com,Chennai,07/07/2022,32.0,consumer
+1151,RAHUL PATEL,rahul.patel51@example.com,Bangalore,2022-09-05,46.0, CONSUMER
+1473,  Kavya Khan ,kavya.khan73@example.com,Jaipur,"Apr 22, 2023",44.0,Consumer
+1116,SAANVI IYER,saanvi.iyer16@example.com,Mumbai,2024-05-16,61.0, CONSUMER
+1254,Ishaan Singh,ISHAAN.SINGH54@EXAMPLE.COM,Pune,01/11/2023,55.0, CONSUMER
+1196,Ananya Khan,ANANYA.KHAN96@EXAMPLE.COM,Hyderabad,2023-02-27,47.0,consumer
+1067,Vivaan Singh,vivaan.singh67@example.com,Jaipur,"Sep 10, 2023",45.0, CONSUMER
+1066,Aarav Verma,aarav.verma66@example.com,Madras,2023-04-28,54.0,Corporate
+1319,ADITYA CHOPRA,ADITYA.CHOPRA19@EXAMPLE.COM,Kolkata,"Jun 26, 2024",0.0,Corporate
+1220,  Rohan Mehta ,rohan.mehta20@example.com,Bangalore,"May 10, 2022",33.0,Corporate
+1488,Meera Nair,meera.nair88@example.com, MUMBAI,unknown,67.0, CONSUMER
+1070,priya kulkarni,priya.kulkarni70@example.com,HYDERABAD ,05/07/2024,27.0,Consumer
+1094,Vivaan Yadav,vivaan.yadav94@example.com,bengaluru,2023-12-30,37.0,consumer
+1069,Karan Yadav,KARAN.YADAV69@EXAMPLE.COM,Madras,"Apr 15, 2024",23.0,Consumer
+1022,Diya Verma,diya.verma22@example.com,HYDERABAD ,"Mar 17, 2024",33.0,HOME OFFICE
+1078,Rahul Joshi,rahul.joshi78@example.com, PUNE,2024-09-15,46.0,consumer
+1370,Sneha Khan,sneha.khan70@example.com,Bombay,2023-07-12,30.0,Consumer
+1358,Priya Joshi,priya.joshi58@example.com,pune,"Apr 12, 2022",26.0,consumer
+1237,Rahul Gupta,RAHUL.GUPTA37@EXAMPLE.COM,mumbai,2023-02-09,43.0, CONSUMER
+1375,Saanvi Verma,saanvi.verma75@example.com,Chennai,2023-09-20,33.0,home office
+1126,Meera Das,meera.das26@example.com,Madras,2022-04-02,52.0,consumer
+1229,Diya Joshi,diya.joshi29@example.com,BANGALORE,"Jun 18, 2023",57.0,consumer
+1398,  Karan Das ,karan.das98@example.com,Hyderabad,2024-07-23,26.0,consumer
+1043,Rahul Bose,rahul.bose43@example.com,BANGALORE,27/03/2023,18.0,Home Office
+1005,  Arjun Patel ,arjun.patel5@example.com,chennai,"Dec 16, 2024",0.0,Consumer
+1307,Diya Patel,diya.patel7@example.com,chennai,2023-10-19,23.0,Consumer
+1065,Karan Joshi,karan.joshi65@example.com,hyderabad,2023-04-30,34.0,consumer
+1404,Meera Chopra,meera.chopra4@example.com,Pune,2022-08-04,55.0,home office
+1110,ananya joshi,ananya.joshi10@example.com,Delhi,2024-01-17,46.0,consumer
+1256,ananya das,ANANYA.DAS56@EXAMPLE.COM,mumbai,2024-08-12,31.0, CONSUMER
+1341,Neha Sharma,neha.sharma41@example.com,kolkata,"May 20, 2024",33.0,consumer
+1206,Saanvi Sharma,SAANVI.SHARMA6@EXAMPLE.COM,bengaluru,26/04/2022,26.0, CONSUMER
+1148,Meera Bose,meera.bose48@example.com,JAIPUR,2023-08-17,62.0, CONSUMER
+1007,  Rahul Joshi ,RAHUL.JOSHI7@EXAMPLE.COM,Delhi,2023-11-12,24.0,Consumer
+1291,Priya Reddy,not_an_email,Chennai,05/02/2023,33.0, CONSUMER
+1320,Aarav Kulkarni,aarav.kulkarni20@example.com,Mumbai,2024-03-08,31.0,Corporate
+1403,Saanvi Bose,saanvi.bose3@example.com,hyderabad,23/06/2024,59.0,consumer
+1371,DIYA MEHTA,DIYA.MEHTA71@EXAMPLE.COM,Chennai,"Mar 05, 2024",21.0,Corporate
+1339,Aditya Iyer,ADITYA.IYER39@EXAMPLE.COM, MUMBAI,"Mar 07, 2023",51.0, CONSUMER
+1260,Ananya Khan,ananya.khan60@example.com,mumbai,2024-03-21,24.0,Corporate
+1283,arjun patel,arjun.patel83@example.com,HYDERABAD ,2022-05-03,47.0,Corporate
+1123,Kavya Verma,kavya.verma23@example.com,Pune,17/01/2022,60.0,Consumer
+1079,Meera Mehta,MEERA.MEHTA79@EXAMPLE.COM,Chennai,18/08/2024,32.0,consumer
+1486,kavya khan,KAVYA.KHAN86@EXAMPLE.COM, PUNE,0000-00-00,32.0,consumer
+1458,Rahul Iyer,rahul.iyer58@example.com,mumbai,2024-12-20,37.0,
+1152,Rahul Verma,RAHUL.VERMA52@EXAMPLE.COM, MUMBAI,2024-10-06,26.0,
+1300,Karan Chopra,karan.chopra0@example.com,jaipur,unknown,, CONSUMER
+1355,Priya Nair,PRIYA.NAIR55@EXAMPLE.COM, PUNE,02/06/2022,54.0,Consumer
+1164,Sneha Nair,sneha.nair64@example.com,Jaipur,2023-02-20,56.0,Consumer
+1323,Diya Kulkarni,diya.kulkarni23@example.com,kolkata,2023-05-21,,consumer
+1326,Rahul Yadav,rahul.yadav26@example.com,delhi,2024-06-27,59.0,Home Office
+1266,  Ananya Chopra ,ananya.chopra66@example.com,Bombay,10/02/2023,52.0, CONSUMER
+1460,  Neha Gupta ,NEHA.GUPTA60@EXAMPLE.COM,Bangalore,2024-05-23,44.0,home office
+1396,diya joshi,diya.joshi96@example.com,kolkata,2024-11-23,52.0,consumer
+1418,RAHUL JOSHI,rahul.joshi18@example.com,New Delhi,"Dec 20, 2024",22.0,CORPORATE 
+1302,diya reddy,diya.reddy2@example.com,HYDERABAD ,22/05/2023,150.0,Consumer
+1279,Sneha Yadav,sneha.yadav79@example.com,HYDERABAD ,"Apr 02, 2023",59.0,Home Office
+1144,Diya Gupta,diya.gupta44@example.com,Delhi,2023-02-03,35.0,Consumer
+1441,Neha Khan,neha.khan41@example.com,DELHI ,2023-06-05,66.0,consumer
+1372,Aarav Sharma,AARAV.SHARMA72@EXAMPLE.COM,bengaluru,"May 23, 2024",45.0, CONSUMER
+1200,Vivaan Iyer,vivaan.iyer0@example.com,Madras,2023-12-21,,Corporate
+1042,Ishaan Chopra,ishaan.chopra42@example.com,Chennai,04/11/2023,18.0,consumer
+1357,Sneha Sharma,sneha.sharma57@example.com,Chennai,2023-07-03,56.0,Consumer
+1492,  Saanvi Verma ,saanvi.verma92@example.com,bengaluru,2024-04-24,49.0,consumer
+1411,saanvi iyer,saanvi.iyer11@example.com,Chennai,2024-12-24,18.0,CORPORATE 
+1232,NEHA DAS,neha.das32@example.com, PUNE,2024-05-15,28.0,Corporate
+1246,Neha Yadav,neha.yadav46@example.com,Jaipur,2022-05-27,60.0,home office
+1314,Ananya Chopra,ananya.chopra14@example.com,chennai,2023-12-10,41.0,Corporate
+1466,Rahul Iyer,rahul.iyer66@example.com,Jaipur,2022-09-14,63.0,Corporate
+1333,  Aditya Singh ,aditya.singh33@example.com,bengaluru,2023-12-30,33.0,Home Office
+1410,Arjun Mehta,arjun.mehta10@example.com,Calcutta,18/01/2023,28.0,consumer
+1386,Aarav Singh,aarav.singh86@example.com,Madras,2024-12-18,33.0,
+1264,Arjun Reddy,arjun.reddy64@example.com, PUNE,2022-08-31,19.0,consumer
+1030,Rohan Gupta,rohan.gupta30@example.com,pune,2024-11-30,36.0,Consumer
+1239,Rahul Iyer,RAHUL.IYER39@EXAMPLE.COM,mumbai,2022-11-07,29.0, CONSUMER
+1251,ISHAAN MEHTA,ishaan.mehta51@example.com,Madras,2022-01-09,64.0,HOME OFFICE
+1163,Neha Yadav,neha.yadav63@example.com, MUMBAI,"May 06, 2023",29.0,Corporate
+1150,Aditya Khan,,Hyderabad,13/11/2023,25.0,Consumer
+1467,kavya chopra,KAVYA.CHOPRA67@EXAMPLE.COM,Jaipur,"Aug 16, 2022",61.0,HOME OFFICE
+1354,Neha Nair,NEHA.NAIR54@EXAMPLE.COM,mumbai,27/08/2022,40.0,corporate
+1462,Ananya Patel,ananya.patel62@example.com,DELHI ,17/03/2022,53.0, CONSUMER
+1095,Ishaan Kulkarni,ISHAAN.KULKARNI95@EXAMPLE.COM,jaipur,04/10/2022,51.0,consumer
+1132,    Ishaan Bose  ,ISHAAN.BOSE32@EXAMPLE.COM,pune,2023-11-07,63.0,corporate
+1222,neha patel,,jaipur,2022-12-16,38.0,Home Office
+1086,Rohan Kulkarni,rohan.kulkarni86@example.com,Calcutta,2023-12-14,28.0, CONSUMER
+1188,Rohan Nair,rohan.nair88@example.com,Kolkata,09/09/2023,30.0,Consumer
+1090,Meera Joshi,MEERA.JOSHI90@EXAMPLE.COM,pune,0000-00-00,39.0,corporate
+1393,Vivaan Bose,vivaan.bose93@example.com,Delhi,2023-03-06,32.0,corporate
+1035,Neha Joshi,NEHA.JOSHI35@EXAMPLE.COM,New Delhi,2022-05-07,37.0,Corporate
+1218,Ananya Gupta,ananya.gupta18@example.com,JAIPUR,26/06/2023,41.0, CONSUMER
+1073,Priya Patel,priya.patel73@example.com,delhi,13/05/2022,47.0,CORPORATE 
+1306,MEERA GUPTA,meera.gupta6@example.com,HYDERABAD ,2024-05-26,21.0,consumer
+1221,Rohan Bose,ROHAN.BOSE21@EXAMPLE.COM,Madras,14/08/2022,42.0,consumer
+1376,Aarav Mehta,aarav.mehta76@example.com,Chennai,2023-01-22,38.0,Corporate
+1463,Vivaan Mehta,not_an_email,Madras,2023-04-23,54.0,CORPORATE 
+1111,Ishaan Singh,ISHAAN.SINGH11@EXAMPLE.COM,Jaipur,2023-07-29,64.0,consumer
+1368,rohan das,ROHAN.DAS68@EXAMPLE.COM,pune,2024-08-05,18.0, CONSUMER
+1013,Sneha Chopra,sneha.chopra13@example.com, PUNE,31/07/2023,65.0, CONSUMER
+1344,Meera Kulkarni,MEERA.KULKARNI44@EXAMPLE.COM,mumbai,07/04/2023,36.0,Home Office
+1199,Sneha Sharma,sneha.sharma99@example.com,kolkata,2024-10-12,23.0,corporate
+1214,Arjun Bose,arjun.bose14@example.com,BANGALORE,2022-05-15,21.0, CONSUMER
+1313,Diya Iyer,DIYA.IYER13@EXAMPLE.COM,Madras,2022-04-23,37.0,Home Office
+1235,Meera Yadav,MEERA.YADAV35@EXAMPLE.COM, MUMBAI,2022-11-19,59.0,corporate
+1306,MEERA GUPTA,meera.gupta6@example.com,HYDERABAD ,2024-05-26,21.0,consumer
+1430,neha bose,neha.bose30@example.com,Chennai,"Oct 30, 2024",44.0, CONSUMER
+1475,  Meera Singh ,  meera.singh75@example.com ,KOLKATA,2023-07-28,,CONSUMER
+1097,Priya Verma,priya.verma97@example.com, MUMBAI,2022-04-30,37.0,Consumer
+1388,Arjun Khan,arjun.khan88@example.com,Delhi,03/01/2023,70.0,Consumer
+1298,Rohan Khan,ROHAN.KHAN98@EXAMPLE.COM, MUMBAI,"Jul 27, 2022",31.0,corporate
+1064,Ishaan Reddy,ishaan.reddy64@example.com,Bombay,12/06/2022,51.0, CONSUMER
+1223,  Neha Patel ,NEHA.PATEL23@EXAMPLE.COM,hyderabad,2024-11-24,32.0,HOME OFFICE
+1096,  Rohan Bose ,ROHAN.BOSE96@EXAMPLE.COM,chennai,"May 21, 2024",61.0,CORPORATE 
+1014,Aarav Verma,aarav.verma14@example.com,Bengaluru,"Mar 25, 2023",58.0, CONSUMER
+1328,Vivaan Iyer,vivaan.iyer28@example.com,Mumbai,23/11/2022,,CORPORATE 
+1018,Neha Chopra,NEHA.CHOPRA18@EXAMPLE.COM,New Delhi,"Feb 26, 2024",54.0,consumer
+1447,Saanvi Patel,saanvi.patel47@example.com,Calcutta,2023-05-05,24.0,Consumer
+1247,KARAN YADAV,KARAN.YADAV47@EXAMPLE.COM, PUNE,09/10/2024,32.0,corporate
+1479,Meera Patel,meera.patel79@example.com,Hyderabad,2022-03-03,55.0,HOME OFFICE
+1419,Aarav Khan,AARAV.KHAN19@EXAMPLE.COM,kolkata,2022-01-29,35.0,Corporate
+1208,Rohan Das,rohan.das8@example.com,Bombay,2023-11-11,29.0,Home Office
+1091,Aarav Iyer,aarav.iyer91@example.com,mumbai,"Jan 09, 2022",45.0,consumer
+1308,Priya Das,priya.das8@example.com,Bangalore,13/06/2024,68.0, CONSUMER
+1342,Kavya Das,kavya.das42@example.com,Kolkata,"Feb 08, 2023",46.0,Corporate
+1381,Karan Kulkarni,KARAN.KULKARNI81@EXAMPLE.COM,JAIPUR,2023-04-19,21.0,Consumer
+1345,Saanvi Gupta,saanvi.gupta45@example.com,Madras,2023-05-22,41.0, CONSUMER
+1407,ISHAAN REDDY,ishaan.reddy7@example.com,mumbai,2024-04-28,43.0,Corporate
+1427,  Diya Sharma ,DIYA.SHARMA27@EXAMPLE.COM,pune,2024-01-10,56.0, CONSUMER
+1482,Saanvi Iyer,saanvi.iyer82@example.com,bengaluru,"Dec 12, 2022",53.0, CONSUMER
+1040,Karan Bose,KARAN.BOSE40@EXAMPLE.COM,Hyderabad,2023-07-27,28.0,Consumer
+1087,Karan Nair,karan.nair87@example.com,Pune,2024-05-10,55.0,CORPORATE 
+1182,Aarav Reddy,aarav.reddy82@example.com,Hyderabad,2023-01-14,35.0,consumer
+1318,ishaan patel,ishaan.patel18@example.com,  BANGALORE ,2024-06-20,,CONSUMER
+1312,Karan Yadav,karan.yadav12@example.com,pune,08/07/2024,32.0,Consumer
+1146,Rahul Joshi,,jaipur,"Apr 07, 2022",58.0,Corporate
+1159,Diya Gupta,diya.gupta59@example.com,Jaipur,06/02/2023,51.0,Consumer
+1499,Rohan Verma,rohan.verma99@example.com,Kolkata,2023-08-09,47.0, CONSUMER
+1453,KAVYA KULKARNI,kavya.kulkarni53@example.com,Calcutta,2022-01-06,55.0,Consumer
+1454,meera mehta,meera.mehta54@example.com,pune,16/05/2023,34.0,HOME OFFICE
+1409,Neha Mehta,neha.mehta9@example.com,JAIPUR,2023-07-05,48.0,corporate
+1432,Ananya Iyer,ananya.iyer32@example.com,BANGALORE,2023-01-05,43.0, CONSUMER
+1201,Saanvi Joshi,saanvi.joshi1@example.com,hyderabad,2024-05-18,,consumer
+1382,Ishaan Chopra,ishaan.chopra82@example.com,bengaluru,2022-12-03,19.0,Consumer
+1293,Vivaan Verma,vivaan.verma93@example.com,delhi,"Aug 12, 2022",70.0,Consumer
+1349,Priya Kulkarni,priya.kulkarni49@example.com, PUNE,2023-01-21,31.0,Home Office
+1072,ISHAAN SINGH,ishaan.singh72@example.com,New Delhi,2024-07-17,,consumer
+1471,Ananya Reddy,ananya.reddy71@example.com,delhi,"Nov 17, 2023",53.0,CORPORATE 
+1120,Arjun Bose,ARJUN.BOSE20@EXAMPLE.COM,New Delhi,2023-12-30,19.0,consumer
+1457,Sneha Iyer,SNEHA.IYER57@EXAMPLE.COM,Hyderabad,25/04/2022,57.0,Consumer
+1484,Diya Patel,DIYA.PATEL84@EXAMPLE.COM,Jaipur,05/03/2023,49.0,Home Office
+1417,  Sneha Gupta ,sneha.gupta17@example.com,delhi,N/A,29.0,consumer
+1107,meera chopra,MEERA.CHOPRA7@EXAMPLE.COM,Pune,2023-02-28,64.0,CORPORATE 
+1352,Saanvi Yadav,saanvi.yadav52@example.com,pune,13/12/2024,27.0,Corporate
+1478,Arjun Yadav,arjun.yadav78@example.com,Madras,2024-07-23,21.0, CONSUMER
+1134,saanvi khan,saanvi.khan34@example.com,New Delhi,2023-05-05,43.0,consumer
+1061,Diya Bose,DIYA.BOSE61@EXAMPLE.COM,delhi,2022-12-07,63.0,home office
+1465,ANANYA SINGH,ananya.singh65@example.com,chennai,2023-04-04,42.0,home office
+1027,Karan Das,karan.das27@example.com,DELHI ,2022-11-23,36.0,Consumer
+1394,Aarav Kulkarni,aarav.kulkarni94@example.com,Jaipur,01/06/2022,40.0,consumer
+1101,meera patel,meera.patel1@example.com,Chennai,2024-01-17,51.0,Home Office
+1020,Kavya Patel,not_an_email,Bangalore,2024-10-23,19.0,Consumer
+1474,MEERA REDDY,meera.reddy74@example.com,Kolkata,"Nov 16, 2024",30.0,Home Office
+1130,  Kavya Iyer ,  kavya.iyer30@example.com ,BENGALURU,"Sep 23, 2023",60.0,home office
+1265,Karan Reddy,karan.reddy65@example.com,kolkata,unknown,, CONSUMER
+1277,KARAN KULKARNI,not_an_email,Bengaluru,16/07/2022,48.0,CORPORATE 
+1009,  Aarav Singh ,aarav.singh9@example.com,Pune,2024-08-25,35.0,consumer
+1364,Neha Verma,neha.verma64@example.com,Calcutta,"Apr 05, 2022",58.0,consumer
+1310,Meera Verma,,Madras,2024-11-01,48.0,CORPORATE 
+1284,Arjun Bose,arjun.bose84@example.com,Pune,2022-09-13,42.0,consumer
+1469,ADITYA DAS,aditya.das69@example.com, PUNE,2023-06-29,54.0,consumer
+1441,NEHA KHAN,NEHA.KHAN41@EXAMPLE.COM,  DELHI  ,2023-06-05,66.0,consumer
+1093,Kavya Mehta,kavya.mehta93@example.com,delhi,2024-06-02,35.0, CONSUMER
+1253,Ishaan Bose,ishaan.bose53@example.com,Bangalore,"Aug 15, 2022",52.0,Corporate
+1033,ROHAN JOSHI,rohan.joshi33@example.com,New Delhi,02/05/2023,69.0,Consumer
+1428,  Meera Reddy ,MEERA.REDDY28@EXAMPLE.COM,HYDERABAD ,"Feb 12, 2022",42.0,home office
+1442,Sneha Sharma,sneha.sharma42@example.com, MUMBAI,2022-01-13,32.0,Consumer
+1136,Vivaan Iyer,vivaan.iyer36@example.com,Kolkata,2022-09-04,, CONSUMER
+1023,Ananya Singh,ANANYA.SINGH23@EXAMPLE.COM,pune,2024-08-07,28.0,consumer
+1063,saanvi reddy,saanvi.reddy63@example.com,Chennai,2024-10-14,29.0,home office
+1149,Rohan Reddy,ROHAN.REDDY49@EXAMPLE.COM,Calcutta,05/03/2024,31.0,CORPORATE 
+1216,Meera Nair,meera.nair16@example.com,Chennai,2023-02-01,39.0,Consumer
+1068,Ishaan Das,ishaan.das68@example.com, PUNE,2022-11-18,41.0,consumer
+1448,  Meera Chopra ,meera.chopra48@example.com,Mumbai,"May 04, 2024",24.0,HOME OFFICE
+1190,  Ananya Sharma ,ananya.sharma90@example.com,BANGALORE,2022-01-20,65.0,Consumer
+1258,ADITYA NAIR,aditya.nair58@example.com,Kolkata,13/12/2024,31.0,Consumer
+1053,Karan Nair,KARAN.NAIR53@EXAMPLE.COM,delhi,"Oct 17, 2023",47.0,CORPORATE 
+1436,neha kulkarni,  neha.kulkarni36@example.com ,  Calcutta ,"Apr 22, 2022",39.0,  Corporate 
+1174,Arjun Kulkarni,arjun.kulkarni74@example.com,jaipur,2023-11-30,62.0,Consumer
+1036,  Neha Patel ,neha.patel36@example.com,hyderabad,12/07/2022,63.0, CONSUMER
+1450,ARJUN DAS,ARJUN.DAS50@EXAMPLE.COM,New Delhi,2023-06-20,28.0,consumer
+1179,Ishaan Gupta,ishaan.gupta79@example.com,pune,2022-05-03,38.0,Home Office
+1168,Aditya Singh,ADITYA.SINGH68@EXAMPLE.COM,Bangalore,19/06/2023,32.0,HOME OFFICE
+1227,Saanvi Bose,SAANVI.BOSE27@EXAMPLE.COM,delhi,2023-01-07,26.0,consumer
+1121,Kavya Iyer,kavya.iyer21@example.com,JAIPUR,"Sep 16, 2022",25.0,Consumer
+1401,meera gupta,meera.gupta1@example.com,kolkata,2024-04-20,70.0,Consumer
+1276,ROHAN KULKARNI,ROHAN.KULKARNI76@EXAMPLE.COM,HYDERABAD ,2022-01-25,62.0,Consumer
+1045,Rahul Sharma,RAHUL.SHARMA45@EXAMPLE.COM,JAIPUR,2023-06-20,50.0,Consumer
+1301,Priya Yadav,priya.yadav1@example.com,Calcutta,2022-05-25,37.0,Consumer
+1325,Rahul Bose,RAHUL.BOSE25@EXAMPLE.COM,Delhi,unknown,40.0,consumer
+1077,ARJUN SINGH,arjun.singh77@example.com,pune,2022-07-07,52.0,consumer
+1209,Saanvi Bose,saanvi.bose9@example.com,chennai,24/12/2023,52.0,consumer
+1369,rahul sharma,RAHUL.SHARMA69@EXAMPLE.COM,pune,13/02/2024,55.0,Home Office
+1395,Kavya Khan,kavya.khan95@example.com,Calcutta,"Jan 21, 2022",19.0, CONSUMER
+1213,  Aarav Chopra ,aarav.chopra13@example.com,Bangalore,2022-11-17,49.0,consumer
+1268,Diya Verma,diya.verma68@example.com,BANGALORE,14/11/2023,57.0,Consumer
+1312,Karan Yadav,karan.yadav12@example.com,pune,08/07/2024,32.0,Consumer
+1217,Rahul Yadav,RAHUL.YADAV17@EXAMPLE.COM,Calcutta,"Jun 28, 2023",69.0,Consumer
+1445,Arjun Bose,arjun.bose45@example.com,HYDERABAD ,22/01/2024,, CONSUMER
+1034,Karan Khan,KARAN.KHAN34@EXAMPLE.COM,Bombay,2024-04-28,51.0,home office
+1010,  Diya Reddy ,DIYA.REDDY10@EXAMPLE.COM,pune,25/10/2024,34.0,consumer
+1486,kavya khan,KAVYA.KHAN86@EXAMPLE.COM, PUNE,0000-00-00,32.0,consumer
+1161,Arjun Das,foo@,Bombay,15/10/2023,30.0,corporate
+1286,Saanvi Mehta,saanvi.mehta86@example.com,Hyderabad,"Dec 24, 2023",27.0,home office
+1296,  Saanvi Gupta ,saanvi.gupta96@example.com,Chennai,26/03/2024,54.0,Consumer
+1105,Vivaan Bose,VIVAAN.BOSE5@EXAMPLE.COM,Madras,2022-10-03,43.0,Home Office
+1313,Diya Iyer,DIYA.IYER13@EXAMPLE.COM,Madras,2022-04-23,37.0,Home Office
+1443,  Kavya Joshi ,kavya.joshi43@example.com,pune,2022-02-27,67.0,Home Office
+1278,  Rohan Bose ,ROHAN.BOSE78@EXAMPLE.COM,chennai,02/02/2024,19.0,Consumer
+1092,Priya Yadav,priya.yadav92@example.com,Bengaluru,"Nov 23, 2024",35.0, CONSUMER
+1485,sneha reddy,SNEHA.REDDY85@EXAMPLE.COM, PUNE,2023-07-19,24.0,Consumer
+1183,  Karan Iyer ,karan.iyer83@example.com,Chennai,"Nov 06, 2023",49.0,Home Office
+1459,Meera Verma,meera.verma59@example.com,Kolkata,2023-10-28,,Consumer
+1316,Saanvi Kulkarni,SAANVI.KULKARNI16@EXAMPLE.COM,Bengaluru,24/07/2022,45.0,consumer
+1202,Karan Singh,karan.singh2@example.com, PUNE,"Sep 05, 2024",58.0,consumer
+1173,Arjun Bose,,hyderabad,2022-01-11,40.0,Consumer
+1233,Priya Yadav,priya.yadav33@example.com,Jaipur,"Dec 26, 2023",25.0,Home Office
+1347,vivaan joshi,,Pune,"May 09, 2023",,consumer
+1037,Priya Bose,,Calcutta,2023-03-29,32.0,HOME OFFICE
+1157,KARAN VERMA,karan.verma57@example.com,BANGALORE,unknown,47.0, CONSUMER
+1003,Meera Mehta,,Bengaluru,2024-06-24,34.0,consumer
+1243,Rahul Reddy,RAHUL.REDDY43@EXAMPLE.COM,Delhi,2023-02-05,41.0,
+1498,Rahul Nair,rahul.nair98@example.com,pune,2023-06-09,23.0,Corporate
+1309,ADITYA PATEL,aditya.patel9@example.com,Pune,"Apr 06, 2022",51.0,consumer
+1290,Saanvi Patel,SAANVI.PATEL90@EXAMPLE.COM,chennai,24/05/2023,36.0,consumer
+1446,arjun bose,arjun.bose46@example.com,jaipur,2022-10-09,59.0,consumer
+1049,KAVYA BOSE,foo@,delhi,03/12/2023,51.0,Corporate
+1415,Kavya Patel,KAVYA.PATEL15@EXAMPLE.COM,pune,2023-08-28,52.0,consumer
+1422,ananya nair,ANANYA.NAIR22@EXAMPLE.COM,Pune,2022-06-10,44.0,CORPORATE 
+1142,Meera Yadav,meera.yadav42@example.com,Pune,2024-03-27,43.0,home office
+1224,Sneha Das,sneha.das24@example.com,hyderabad,2022-10-29,35.0,consumer
+1184,Sneha Patel,sneha.patel84@example.com,kolkata,2023-10-28,56.0,consumer
+1493,Rahul Singh,RAHUL.SINGH93@EXAMPLE.COM,Jaipur,2023-08-10,34.0,Consumer
+1169,Saanvi Nair,saanvi.nair69@example.com,bengaluru,2022-12-24,26.0,Consumer
+1118,  Karan Sharma ,karan.sharma18@example.com,New Delhi,"Jun 04, 2024",150.0,consumer
+1002,Meera Reddy,MEERA.REDDY2@EXAMPLE.COM,chennai,2024-09-09,52.0,CORPORATE 
+1114,Rahul Iyer,RAHUL.IYER14@EXAMPLE.COM,jaipur,08/03/2022,63.0,Consumer
+1166,Rohan Kulkarni,rohan.kulkarni66@example.com,Mumbai,19/12/2022,53.0, CONSUMER
+1185,Arjun Nair,ARJUN.NAIR85@EXAMPLE.COM,New Delhi,unknown,18.0, CONSUMER
+1373,Aditya Khan,aditya.khan73@example.com,Bangalore,2023-10-01,67.0,home office
+1275,Aditya Verma,ADITYA.VERMA75@EXAMPLE.COM,kolkata,07/06/2024,24.0,home office
+1001,Karan Patel,karan.patel1@example.com,Jaipur,"Jul 22, 2022",46.0, CONSUMER
+1305,MEERA CHOPRA,meera.chopra5@example.com,JAIPUR,2022-07-06,42.0,home office
+1384,  Arjun Singh ,arjun.singh84@example.com,mumbai,01/12/2022,32.0,corporate
+1406,Arjun Bose,arjun.bose6@example.com,kolkata,2022-04-27,26.0,Consumer
+1021,Rahul Gupta,,kolkata,2023-04-24,26.0,home office
+1177,Karan Patel,karan.patel77@example.com,Chennai,2024-11-18,29.0,Corporate
+1336,Meera Reddy,MEERA.REDDY36@EXAMPLE.COM,Jaipur,24/12/2022,18.0,consumer
+1380,Ishaan Verma,ISHAAN.VERMA80@EXAMPLE.COM,Jaipur,02/08/2022,62.0, CONSUMER
+1172,Meera Singh,meera.singh72@example.com,pune,"Jan 31, 2024",18.0, CONSUMER
+1147,Vivaan Khan,vivaan.khan47@example.com,delhi,28/05/2022,57.0,Corporate
+1032,Rohan Verma,@bar.com,chennai,2022-01-19,36.0,consumer
+1153,Kavya Iyer,kavya.iyer53@example.com,mumbai,2023-12-15,51.0,HOME OFFICE
+1414,neha das,neha.das14@example.com,Calcutta,2024-10-08,62.0,consumer
+1317,Priya Verma,,Kolkata,"Sep 29, 2024",32.0,corporate
+1259,Saanvi Das,saanvi.das59@example.com,BANGALORE,"May 14, 2024",49.0,Consumer
+1475,Meera Singh,meera.singh75@example.com,kolkata,2023-07-28,,Consumer
+1338,diya mehta,diya.mehta38@example.com,Bangalore,20/06/2022,69.0,consumer
+1385,ishaan sharma,ishaan.sharma85@example.com,HYDERABAD ,27/11/2022,61.0,  Home Office 
+1480,Karan Khan,KARAN.KHAN80@EXAMPLE.COM,New Delhi,2024-02-05,28.0,home office
+1399,  Rahul Iyer ,rahul.iyer99@example.com,pune,04/10/2023,52.0, CONSUMER
+1424,Ananya Kulkarni,ananya.kulkarni24@example.com,New Delhi,30/08/2023,43.0,home office
+1481,Sneha Bose,sneha.bose81@example.com,JAIPUR,18/09/2022,54.0,consumer
+1423,Rahul Verma,not_an_email,Calcutta,0000-00-00,51.0,consumer
+1120,Arjun Bose,ARJUN.BOSE20@EXAMPLE.COM,New Delhi,2023-12-30,19.0,consumer
+1257,Vivaan Nair,vivaan.nair57@example.com,JAIPUR,2024-02-13,47.0,Consumer
+1250,Priya Singh,priya.singh50@example.com,hyderabad,16/06/2024,56.0,Consumer
