@@ -9,7 +9,7 @@ A reproducible pandas pipeline that profiles, cleans, validates, joins, and summ
 python make_messy_data.py data/raw
 
 # 2. Profile the raw tables
-python profile.py data/raw
+python profile_data.py data/raw
 
 # 3. Run the end-to-end cleaning, validation, and analysis pipeline
 python run_pipeline.py data/raw data/clean

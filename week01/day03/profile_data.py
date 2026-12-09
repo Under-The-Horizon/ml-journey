@@ -24,12 +24,20 @@ def profile_table(name: str, df: pd.DataFrame) -> None:
 
 
 def main() -> None:
-    base_dir = Path(__file__).resolve().parent
-    raw_dir = base_dir / "data" / "raw"
-    customers = pd.read_csv(raw_dir / "customers.csv")
-    orders = pd.read_csv(raw_dir / "orders.csv")
-    profile_table("customers", customers)
-    profile_table("orders", orders)
+    if len(sys.argv) > 1:
+        target = Path(sys.argv[1])
+    else:
+        target = Path(__file__).resolve().parent / "data" / "raw"
+
+    if target.is_file():
+        df = pd.read_csv(target)
+        profile_table(target.stem, df)
+    elif target.is_dir():
+        for csv_path in sorted(target.glob("*.csv")):
+            profile_table(csv_path.stem, pd.read_csv(csv_path))
+    else:
+        print(f"Error: path not found: {target}", file=sys.stderr)
+        sys.exit(1)
 
 if __name__ == "__main__":
     main()

@@ -4,14 +4,20 @@ import pytest
 
 from analysis import run_analysis
 from clean import clean_customers, clean_orders, validate
-
-RAW_DIR = Path(__file__).parent / "data" / "raw"
-
+import make_messy_data
 
 @pytest.fixture(scope="module")
-def cleaned_data() -> tuple[pd.DataFrame, pd.DataFrame]:
-    customers = clean_customers(pd.read_csv(RAW_DIR / "customers.csv"))
-    orders = clean_orders(pd.read_csv(RAW_DIR / "orders.csv"))
+def raw_dir(tmp_path_factory):
+    out = tmp_path_factory.mktemp("raw")
+    c, o, _ = make_messy_data.generate()
+    c.to_csv(out / "customers.csv", index=False)
+    o.to_csv(out / "orders.csv", index=False)
+    return out
+
+@pytest.fixture(scope="module")
+def cleaned_data(raw_dir):
+    customers = clean_customers(pd.read_csv(raw_dir / "customers.csv"))
+    orders = clean_orders(pd.read_csv(raw_dir / "orders.csv"))
     validate(customers, orders)
     return customers, orders
 
@@ -85,6 +91,22 @@ def test_join_and_revenue_facts(cleaned_data: tuple[pd.DataFrame, pd.DataFrame])
 
     top3 = results["top3_cities"]
     assert list(top3.index) == ["Pune", "Chennai", "Delhi"]
-    assert top3["Pune"] == pytest.approx(874_794.66)
-    assert top3["Chennai"] == pytest.approx(850_532.68)
-    assert top3["Delhi"] == pytest.approx(786_944.90)
+    assert delivered_total == pytest.approx(5_693_969.98, abs=0.01)
+    assert top3["Pune"] == pytest.approx(874_794.66, abs=0.01)
+    assert top3["Chennai"] == pytest.approx(850_532.68, abs=0.01)
+    assert top3["Delhi"] == pytest.approx(786_944.90, abs=0.01)
+
+def test_validate_rejects_unknown_city(cleaned_data: tuple[pd.DataFrame, pd.DataFrame]) -> None:
+    customers, orders = cleaned_data
+    bad_customers = customers.copy()
+    bad_customers.loc[bad_customers.index[0], "city"] = "Atlantis"
+    with pytest.raises(AssertionError):
+        validate(bad_customers, orders)
+
+
+def test_validate_rejects_invalid_status(cleaned_data: tuple[pd.DataFrame, pd.DataFrame]) -> None:
+    customers, orders = cleaned_data
+    bad_orders = orders.copy()
+    bad_orders.loc[bad_orders.index[0], "status"] = "lost_in_space"
+    with pytest.raises(AssertionError):
+        validate(customers, bad_orders)
