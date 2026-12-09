@@ -5,3 +5,7 @@ __pycache__/
 *.pyc
 .env
 week01/day03/data/
+*.db 
+.DS_Store 
+.vscode/
+.idea/
